@@ -1,0 +1,20 @@
+{
+  "feature_names": [
+    "feature_a",
+    "feature_b",
+    "feature_c"
+  ],
+  "residual_quantiles": {
+    "p10": -10422.5,
+    "p90": 10422.500000000002,
+    "p025": -11080.625,
+    "p975": 11811.874999999998
+  },
+  "test_mae": 25500.0,
+  "train_rows": 4,
+  "feature_importances": {
+    "feature_a": 0.34330608196023155,
+    "feature_b": 0.3445495220550441,
+    "feature_c": 0.31214439598472443
+  }
+}

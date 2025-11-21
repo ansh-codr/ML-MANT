@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cost Estimator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Transparent Cost Estimate</h1>
+      <form id="predict-form">
+        <label>
+          Feature A
+          <input type="number" step="any" name="feature_a" value="1.0" required />
+        </label>
+        <label>
+          Feature B
+          <input type="number" step="any" name="feature_b" value="10" required />
+        </label>
+        <label>
+          Feature C
+          <input type="number" step="any" name="feature_c" value="200" required />
+        </label>
+        <button type="submit">Estimate</button>
+      </form>
+
+      <section id="result">
+        <h2>Result</h2>
+        <pre id="result-text">Fill the form to get an estimate.</pre>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
